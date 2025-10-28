@@ -1,0 +1,234 @@
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', 'Helvetica Neue', sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 移除输入框的默认样式 */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px white inset !important;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  background: white;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-icon {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+  color: #667eea;
+}
+
+.header-content h1 {
+  color: #333;
+  margin: 0;
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.login-button {
+  height: 48px;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.face-login-button {
+  height: 48px;
+  font-size: 16px;
+  border-color: #667eea;
+  color: #667eea;
+  margin-top: 8px;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #f44336;
+  background-color: #ffebee;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  border-left: 4px solid #f44336;
+}
+
+.error-message mat-icon {
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+}
+
+/* 表单字段样式 */
+mat-form-field {
+  margin-bottom: 8px;
+}
+
+/* 加载状态 */
+mat-spinner {
+  margin: 0 auto;
+}
+
+/* 按钮禁用状态 */
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 响应式设计 */
+@media (max-width: 480px) {
+  .login-card {
+    margin: 10px;
+    padding: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  .login-container {
+    padding: 10px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .login-icon {
+    font-size: 40px;
+    width: 40px;
+    height: 40px;
+  }
+  
+  .header-content h1 {
+    font-size: 20px;
+  }
+}
+
+/* 平板设备优化 */
+@media (min-width: 481px) and (max-width: 768px) {
+  .login-card {
+    max-width: 450px;
+  }
+}
+
+/*  Material 表单字段自定义样式 */
+::ng-deep .mat-form-field-outline {
+  color: rgba(0, 0, 0, 0.12);
+}
+
+::ng-deep .mat-form-field-appearance-outline.mat-form-field-focused .mat-form-field-outline-thick {
+  color: #667eea;
+}
+
+::ng-deep .mat-form-field-label {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+::ng-deep .mat-form-field.mat-focused .mat-form-field-label {
+  color: #667eea;
+}
+
+/* 输入框焦点状态 */
+::ng-deep .mat-input-element:focus {
+  caret-color: #667eea;
+}
+
+/* 按钮悬停效果 */
+.login-button:hover:not(:disabled) {
+  background-color: #5a6fd8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.face-login-button:hover:not(:disabled) {
+  background-color: rgba(102, 126, 234, 0.04);
+  transform: translateY(-1px);
+}
+
+/* 过渡动画 */
+.login-card,
+button,
+mat-form-field {
+  transition: all 0.3s ease;
+}
+
+/* 辅助文本样式 */
+mat-hint {
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+/* 卡片标题样式 */
+mat-card-header {
+  justify-content: center;
+  padding: 0 0 16px 0;
+}
+
+mat-card-content {
+  padding: 0;
+}
+
+/* 确保表单元素正确对齐 */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 按钮容器，确保按钮正确对齐 */
+.button-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+}

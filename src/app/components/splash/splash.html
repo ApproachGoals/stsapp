@@ -1,0 +1,35 @@
+
+<div class="splash-container">
+    <p>splash works!</p>
+  <div class="splash-content">
+    <!-- 应用Logo -->
+    <div class="logo">
+      <img src="assets/logo.png" alt="App Logo">
+    </div>
+    
+    <!-- 应用名称 -->
+    <h1 class="app-name">我的应用</h1>
+    
+    <!-- 状态信息 -->
+    <div class="status-area">
+      <p class="status-message">{{ statusMessage }}</p>
+      
+      <!-- 加载指示器 -->
+      <div *ngIf="isConnecting" class="loading-spinner">
+        <div class="spinner"></div>
+      </div>
+      
+      <!-- 重试按钮 -->
+      <div *ngIf="connectionFailed" class="retry-section">
+        <button class="retry-btn" (click)="retryConnection()">
+          重新连接
+        </button>
+      </div>
+    </div>
+    
+    <!-- 版本信息等 -->
+    <div class="footer">
+      <p>Version 1.0.0</p>
+    </div>
+  </div>
+</div>
